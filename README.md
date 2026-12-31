@@ -1,3 +1,5 @@
+> **구버전 저장소 안내**: 이 저장소는 초기 개발 버전입니다. 최신 백엔드 코드는 [accountbook-backend](https://github.com/junhyeok0929/accountbook-backend)에서 관리합니다.
+
 # 📖 추억가계부 (Memoir Accountbook)
 
 Spring Boot와 Spring Security(JWT)를 기반으로, **보안 인증/인가 기능이 적용된** 감성 기록형 가계부 백엔드 REST API 서버입니다.
